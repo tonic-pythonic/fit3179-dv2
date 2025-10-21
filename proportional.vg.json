@@ -47,7 +47,7 @@
     },
     {
       "data": {
-        "url": "csv/gdp-worldbank.csv"
+        "url": "csv/gdp-per-capita.csv"
       },
       "transform": [
         {
@@ -98,4 +98,5 @@
       }
     }
   ]
+
 }
